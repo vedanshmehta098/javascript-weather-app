@@ -1,55 +1,49 @@
-Here’s a clean, copyable `README.md` for your Weather App:
-
----
-
-```markdown
 # 🌦️ Weather App
 
-A simple and responsive Weather App that allows users to search for real-time weather information by city name using the WeatherAPI.
+A simple and responsive Weather App that allows users to search for real-time weather information by city name using WeatherAPI.
 
 ---
 
 ## 🚀 Features
 
-- 🔍 Search weather by city name
-- 🌡️ Displays temperature in Celsius
-- 🌤️ Shows weather condition with icon
-- 💧 Humidity information
-- 💨 Wind speed details
-- ❌ Error handling for invalid inputs
-- 📱 Responsive UI
+* 🔍 Search weather by city name
+* 🌡️ Displays temperature in Celsius
+* 🌤️ Shows weather condition with icon
+* 💧 Humidity information
+* 💨 Wind speed details
+* ❌ Error handling for invalid inputs
+* 📱 Responsive UI
 
 ---
 
 ## 🛠️ Tech Stack
 
-- HTML5
-- CSS3 (Glassmorphism UI)
-- JavaScript (Vanilla JS)
-- WeatherAPI
+* HTML5
+* CSS3 (Glassmorphism UI)
+* JavaScript (Vanilla JS)
+* WeatherAPI
 
 ---
 
 ## 📂 Project Structure
 
 ```
-
 weather-app/
 │
 ├── index.html
 ├── style.css
 └── index.js
-
-````
+```
 
 ---
 
 ## ⚙️ Setup Instructions
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/your-username/weather-app.git
-````
+   ```
 
 2. Navigate into the project folder:
 
@@ -65,7 +59,7 @@ weather-app/
 
 This app uses **WeatherAPI**.
 
-1. Go to: [https://www.weatherapi.com/](https://www.weatherapi.com/)
+1. Go to: https://www.weatherapi.com/
 2. Sign up and get your API key
 3. Replace the API key in `index.js`:
 
@@ -95,4 +89,3 @@ const apiKey = "YOUR_API_KEY_HERE";
 ## 📜 License
 
 This project is open-source and free to use.
-
